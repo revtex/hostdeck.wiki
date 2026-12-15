@@ -12,8 +12,8 @@ This page takes you from an empty window to a working SSH connection. You need t
 Connections open as tabs in the big area.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/revtex/hostdeck/images/add-menu.png" width="330" alt="The + menu: new connection, new from template, new folder and two kinds of import">
-  <img src="https://raw.githubusercontent.com/wiki/revtex/hostdeck/images/main-menu.png" width="230" alt="The main menu">
+  <img src="https://raw.githubusercontent.com/wiki/revtex/hostdeck/images/add-menu.png" width="330" valign="top" alt="The + menu: new connection, new from template, new folder and two kinds of import">
+  <img src="https://raw.githubusercontent.com/wiki/revtex/hostdeck/images/main-menu.png" width="230" valign="top" alt="The main menu">
 </p>
 
 ## Save your first connection

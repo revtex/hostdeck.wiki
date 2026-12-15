@@ -8,9 +8,9 @@ Hostdeck keeps all your servers in one window: SSH terminals, Windows and Linux 
 2. [Connect to your first server](Getting-Started). It takes about five minutes.
 3. Coming from PuTTY, MobaXterm, Remmina or Ásbrú? [Bring your connections with you](Importing-Connections).
 
-## I want to…
+## Find what you need
 
-| | |
+| What you want to do | Where to look |
 | --- | --- |
 | sort my servers into folders, or find one quickly | [Organising connections](Organising-Connections) |
 | stop typing passwords | [SSH keys](SSH-Keys) and [Passwords and logins](Passwords-and-Logins) |
